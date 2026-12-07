@@ -23,3 +23,13 @@ The dataset contains 1000 observations and 13 variables.
 - Age Distribution
 - Stress Level Distribution
 - Sleep Hours Distribution
+## Visualizations
+
+### Age Distribution
+![Age Distribution](age_distribution)
+
+### Stress Distribution
+![Stress Distribution](stress_distribution)
+
+### Sleep Hours Distribution
+![Sleep Hours Distribution](sleep_distribution)
